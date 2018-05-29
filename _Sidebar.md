@@ -13,12 +13,35 @@
 * (Name TOD)
 
 ## [**Locations**](https://github.com/boaromayo/ur-prinz/wiki/Locations)
-* [Latheswicke](https://github.com/boaromayo/ur-prinz/wiki/Latheswicke)
+### **Towns**
+* [**Ghadesia**]()
 * [Mintmond]()
 * [Garron]()
+* (Name TOD)
 * [Dariet]()
-* [**Ghadesia**]()
+* [Latheswicke](https://github.com/boaromayo/ur-prinz/wiki/Latheswicke)
 * Augustine
+### **Places**
+* Lake Ghadesia
+* Biblia Ghadesia
+* Bathel Forest
+* Wicke Hollow
+* Palachi Woods
+* Ritual Circle
+* Lone Smithy's Hut
+* Lone Mine
+* Lake Dariet
+* Ramherry Pass
+* Crossing Stop
+* Ghadesia Crossing
+* Ghadesia Tunnel
+* Undyria Passage
+* Gandyria Passage
+* Ghadesia Front Line
+* Ghadesia Base
+* **Palacia Ghadesia**
+* Crossing
+* Cottage
 
 ## [**System**]()
 
