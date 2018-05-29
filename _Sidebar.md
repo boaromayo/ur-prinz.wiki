@@ -5,12 +5,17 @@
 ## [**Plot**]()
 
 ## [**Characters**](https://github.com/boaromayo/ur-prinz/wiki/Characters)
+### Protagonists
 * [Celine (WIP name)]()
 * (Name TOD)
 * [Aldous]()
 * [Olfand]()
 * [Mary]()
 * (Name TOD)
+### Others
+* Ell
+* Duke ir Leon
+* Sovereign of the Land
 
 ## [**Locations**](https://github.com/boaromayo/ur-prinz/wiki/Locations)
 ### **Towns**
