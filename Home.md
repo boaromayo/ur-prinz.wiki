@@ -1,4 +1,4 @@
-<p style="text-align: center;" markdown="1">![ur-prinz logo](https://github.com/boaromayo/ur-prinz/blob/master/img/urprinz-logo-readme-image-v1.png)</p>
+![ur-prinz logo](https://github.com/boaromayo/ur-prinz/blob/master/img/urprinz-logo-readme-image-v1.png)
 # Welcome to the **Biblia Prinzia**!
 The database of everything about the RPG *ur-prinz: Imperial Seal*, covering the characters, plots, and features in the game!<br/>
 
