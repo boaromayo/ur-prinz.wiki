@@ -22,8 +22,6 @@
 * [Latheswicke](https://github.com/boaromayo/ur-prinz/wiki/Latheswicke)
 * Augustine
 ### **Places**
-* Lake Ghadesia
-* Biblia Ghadesia
 * Bathel Forest
 * Wicke Hollow
 * Palachi Woods
@@ -39,9 +37,11 @@
 * Gandyria Passage
 * Ghadesia Front Line
 * Ghadesia Base
-* **Palacia Ghadesia**
 * Crossing
 * Cottage
+* Lake Ghadesia
+* **Biblia Ghadesia**
+* **Palacia Ghadesia**
 
 ## [**System**]()
 
