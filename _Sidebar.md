@@ -18,6 +18,7 @@
 * Sovereign of the Land
 
 ## [**Locations**](https://github.com/boaromayo/ur-prinz/wiki/Locations)
+* [**Anameia**]()
 ### **Towns**
 * [**Ghadesia**]()
 * [Mintmond]()
