@@ -1,5 +1,3 @@
-# Latheswicke
-
 A small town located in [Anameia]()'s western countryside. Surrounded by magically cold mountains, dense fog, coniferous trees, and the river to the south, this town is the home of simple, magi-learned citizens, and potential artists. 
 
 Thriving on the surrounding flora and fauna, the town is agrarian- and magics-based. The town's claim to fame lies in the town's medicines, folktales, songs, art, and baked goods, giving Latheswicke nicknames such as, "The Medicine Town", "The Lute of Anameia", and "The Bakery Capital". Other famed features of note are its mana charms that keep the fog out of the town, its small Bard's School (also an art school). 
