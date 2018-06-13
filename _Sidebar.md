@@ -39,6 +39,7 @@
 * Ramherry Pass
 * Crossing Stop
 * Ghadesia Crossing
+* Finbeel Pass
 * Ghadesia Tunnel
 * Undyria Passage
 * Gandyria Passage
