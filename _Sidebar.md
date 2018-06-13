@@ -27,6 +27,7 @@
 * (Name TOD)
 * [Dariet]()
 * [Latheswicke](https://github.com/boaromayo/ur-prinz/wiki/Latheswicke)
+* Ghadilette
 * Augustine
 ### **Places**
 * Bathel Forest
