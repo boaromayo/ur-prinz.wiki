@@ -7,7 +7,7 @@
 ## [**Characters**](../Characters)
 ### Protagonists
 * [Celine (WIP name)]()
-* (Name TOD)
+* [Tadeus (WIP name)]()
 * [Aldous]()
 * [Olfand]()
 * [Mary]()
