@@ -2,9 +2,9 @@
 
 ## [**Lore**]()
 
-## [**Plot**](../Plot)
+## [**Plot**](./Plot)
 
-## [**Characters**](../Characters)
+## [**Characters**](./Characters)
 ### Protagonists
 * [Celine (WIP name)]()
 * [Tadeus (WIP name)]()
@@ -18,7 +18,7 @@
 * Duke ir Leon
 * Sovereign of the Land
 
-## [**Locations**](../Locations)
+## [**Locations**](./Locations)
 ### Countries
 * [**Anameia**]()
 ### **Towns**
@@ -27,7 +27,7 @@
 * [Garron]()
 * [Ghadilette]()
 * [Dariet]()
-* [Latheswicke](../Latheswicke)
+* [Latheswicke](./Latheswicke)
 * Augustine
 ### **Places**
 * Bathel Forest
