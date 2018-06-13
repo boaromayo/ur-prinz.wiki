@@ -2,9 +2,9 @@
 
 ## [**Lore**]()
 
-## [**Plot**]()
+## [**Plot**](../Plot)
 
-## [**Characters**](https://github.com/boaromayo/ur-prinz/wiki/Characters)
+## [**Characters**](../Characters)
 ### Protagonists
 * [Celine (WIP name)]()
 * (Name TOD)
@@ -17,7 +17,7 @@
 * Duke ir Leon
 * Sovereign of the Land
 
-## [**Locations**](https://github.com/boaromayo/ur-prinz/wiki/Locations)
+## [**Locations**](../Locations)
 ### Countries
 * [**Anameia**]()
 ### **Towns**
@@ -26,7 +26,7 @@
 * [Garron]()
 * [Ghadilette]()
 * [Dariet]()
-* [Latheswicke](https://github.com/boaromayo/ur-prinz/wiki/Latheswicke)
+* [Latheswicke](../Latheswicke)
 * Augustine
 ### **Places**
 * Bathel Forest
