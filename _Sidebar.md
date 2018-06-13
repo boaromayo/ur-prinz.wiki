@@ -14,6 +14,7 @@
 * (Name TOD)
 ### Others
 * Ell
+* Calamethia
 * Duke ir Leon
 * Sovereign of the Land
 
