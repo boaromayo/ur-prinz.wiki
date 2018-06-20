@@ -6,7 +6,7 @@
 
 ## [**Characters**](./Characters)
 ### Protagonists
-* [Celine/Cayma/Mitzi](./Celine)
+* [Celine/Cayma/Mitzi/Milah](./Celine)
 * [Tadeus (WIP name)](./Tadeus)
 * [Aldous](./Aldous)
 * [Olfand](./Olfand)
