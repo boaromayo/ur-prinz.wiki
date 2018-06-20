@@ -1,6 +1,6 @@
 # [Wiki Home Page](https://github.com/boaromayo/ur-prinz/wiki)
 
-## [**Lore**]()
+## [**Lore**](./Lore)
 
 ## [**Plot**](./Plot)
 
