@@ -1,6 +1,6 @@
 ## **In a time and reality distant from ours...**
 
-In the southern part of the continent of Anameia, in the state of Ghadesia, lived the noblest of men, The Sovereign of the Land. He ruled with a benevolent, yet firm hand over the land's citizens, with His fellow nobles overseeing the day-to-day basis of His Government. The towns and provinces in His territories bustled with vigor, the lands under His watch knew no end to their beauty, and the people living on His land boomed with success... 
+In the southern part of the continent of Anameia, in the state of Ghadesia, lived the noblest of men, **The Sovereign of the Land**. He ruled with a benevolent, yet firm hand over the land's citizens, with His fellow nobles overseeing the day-to-day basis of His Government. The towns and provinces in His territories bustled with vigor, the lands under His watch knew no end to their beauty, and the people living on His land boomed with success... 
 
 In all, the land was indeed a good place to live. The people were satisfied, and happy, and The Sovereign of the Land saw the people's prosperity as Good.
 
