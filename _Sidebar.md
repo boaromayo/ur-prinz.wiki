@@ -55,3 +55,9 @@
 ## [**System**]()
 
 ## [**Items**]()
+* Consumables (non-food)
+* Weapons
+* Food List
+* Crafting List
+* Ingredients
+* Materials
