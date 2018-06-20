@@ -1,4 +1,4 @@
-* [1 General](../Tadeus#General)
+* [1 General](./Tadeus#General)
 * 2 Abilities
 
 ## General
