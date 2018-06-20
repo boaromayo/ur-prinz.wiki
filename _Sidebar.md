@@ -6,11 +6,11 @@
 
 ## [**Characters**](./Characters)
 ### Protagonists
-* [Celine (WIP name)]()
-* [Tadeus (WIP name)]()
-* [Aldous]()
-* [Olfand]()
-* [Mary]()
+* [Celine (WIP name)](./Celine)
+* [Tadeus (WIP name)](./Tadeus)
+* [Aldous](./Aldous)
+* [Olfand](./Olfand)
+* [Mary](./Mary)
 * (Name TOD)
 ### Others
 * Ell
