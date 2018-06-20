@@ -6,12 +6,12 @@
 
 ## [**Characters**](./Characters)
 ### Protagonists
-* [Celine (WIP name)](./Celine)
+* [Celine/Cayma/Mitzi](./Celine)
 * [Tadeus (WIP name)](./Tadeus)
 * [Aldous](./Aldous)
 * [Olfand](./Olfand)
 * [Mary](./Mary)
-* Yulree
+* Yulree/Yulria
 ### Others
 * Ell
 * Calamethia
