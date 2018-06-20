@@ -1,0 +1,1 @@
+[Home](./Home) | [Characters](./Characters) | [Locations](./Locations)
