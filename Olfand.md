@@ -1,4 +1,4 @@
-* [1 General]
+* [1 General](./Olfand#General)
 * 2 Abilities
 
 ## General
